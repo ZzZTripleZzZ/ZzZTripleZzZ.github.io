@@ -4,7 +4,7 @@ date: 2026-04-28
 tags: ["Digital Twin", "Network Optimization", "Backward Optimization"]
 author: ["Z. Zhang", "D. Chen", "A. Gao", "M. Wang", "M. Chen", "M. Fang", "X. Yang", "Y. Liu"]
 venue: "IEEE International Conference on Distributed Computing Systems"
-venueShort: "ICDCS 2026"
+venueShort: "ICDCS 2026 (AR: 18.6%)"
 tldr: "Introduces network digital untwinning, which removes deprecated contributions from a network digital twin through checkpoint rollback and remapping, with guarantees that the result is indistinguishable from a twin rebuilt from scratch."
 pdf: "https://arxiv.org/pdf/2605.00169"
 arxiv: "https://arxiv.org/abs/2605.00169"

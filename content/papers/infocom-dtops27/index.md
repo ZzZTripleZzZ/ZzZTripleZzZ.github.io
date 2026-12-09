@@ -4,7 +4,7 @@ date: 2026-12-08
 tags: ["Digital Twin", "O-RAN", "xApp", "Real-Time Control"]
 author: ["Z. Zhang", "M. Han", "K. Srinivasan", "Y. Liu"]
 venue: "IEEE International Conference on Computer Communications"
-venueShort: "INFOCOM 2027"
+venueShort: "INFOCOM 2027 (AR: 16.7%)"
 tldr: "A real-time operational digital twin for O-RAN scheduling control that keeps a streaming replica of the live network with provably bounded staleness and screens each candidate xApp before deployment, implemented over the air on the POWDER testbed."
 papertype: "Conference"
 bibtex: |

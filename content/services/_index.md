@@ -38,6 +38,7 @@ College of Engineering, North Carolina State University, 2024.
 
 - **Co-Chair** --- Workshop on Digital Twins over NextG Wireless Networks, IEEE INFOCOM 2027
 - **Co-Chair** --- 3rd Workshop on Digital Twins over NextG Wireless Networks, IEEE GLOBECOM 2026
+- **TPC / Publicity / Web Chair** --- Workshop on Digital Twins over NextG Wireless Networks (DTwin 2026), ACM MobiCom 2026
 
 ---
 
@@ -49,22 +50,21 @@ College of Engineering, North Carolina State University, 2024.
 - IEEE Journal on Selected Areas in Communications (JSAC)
 - IEEE Transactions on Information Forensics and Security (TIFS)
 - IEEE Transactions on Mobile Computing (TMC)
+- IEEE Transactions on Networking (ToN)
+- IEEE Internet of Things Journal (IoT-J)
 - IEEE Transactions on Network Science and Engineering (TNSE)
 - IEEE Transactions on Vehicular Technology (TVT)
 - IEEE Transactions on Green Communications and Networking (TGCN)
-- Springer Nature -- Journal of King Saud University: Computer and Information Sciences
-- Springer Nature -- The Journal of Supercomputing
-- Springer Nature -- Cluster Computing
+- ACM Transactions on Internet Technology (TOIT)
+- etc.
 
 ---
 
 ### Conference Reviewing
 
-- IEEE Intelligent Vehicles Symposium (IV) 2026
-- ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWIM) 2025
-- IEEE Conference on Network Functions Virtualization and Software-Defined Networking (NFV-SDN) 2025
+- IEEE Intelligent Vehicles Symposium (IV) 2026, 2027
+- International Conference on Computer Communications and Networks (ICCCN) 2026
+- ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (MSWiM) 2025, 2026
 - IEEE International Conference on Intelligent Transportation Systems (ITSC) 2025
-- IEEE Symposium on Computers and Communications (ISCC) 2025
 - IEEE International Conference on Communications (ICC) 2025
-- IEEE Consumer Communications and Networking Conference (CCNC) 2025
-- IEEE Conference on Local Computer Networks (LCN) 2024
+- etc.

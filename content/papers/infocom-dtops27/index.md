@@ -6,6 +6,8 @@ author: ["Z. Zhang", "M. Han", "K. Srinivasan", "Y. Liu"]
 venue: "IEEE International Conference on Computer Communications"
 venueShort: "INFOCOM 2027 (AR: 16.7%)"
 tldr: "A real-time operational digital twin for O-RAN scheduling control that keeps a streaming replica of the live network with provably bounded staleness and screens each candidate xApp before deployment, implemented over the air on the POWDER testbed."
+pdf: "https://arxiv.org/pdf/2612.23383"
+arxiv: "https://arxiv.org/abs/2612.23383"
 papertype: "Conference"
 bibtex: |
   @inproceedings{zhang2027dtops,
@@ -14,6 +16,13 @@ bibtex: |
     booktitle={IEEE International Conference on Computer Communications (INFOCOM)},
     year={2027}
   }
+---
+
+##### Download
+
++ [Paper](https://arxiv.org/pdf/2612.23383)
++ [arXiv](https://arxiv.org/abs/2612.23383)
+
 ---
 
 ##### Abstract
